@@ -492,3 +492,38 @@ body {
   .dot, .led-on { animation: none; }
   .ticker-track { animation: none; transform: none; }
 }
+
+/* CAPITAL FLOW MONITOR NAVIGATION */
+.main-nav {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 12px 0 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border, #263044);
+  scrollbar-width: thin;
+}
+
+.main-nav-btn {
+  flex: 0 0 auto;
+  padding: 10px 16px;
+  border: 1px solid var(--border, #263044);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted, #8994a8);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.main-nav-btn:hover,
+.main-nav-btn.active {
+  color: var(--text, #ffffff);
+  background: rgba(212, 175, 55, 0.12);
+  border-color: #d4af37;
+}
+
+.main-nav-btn.active {
+  font-weight: 600;
+}
