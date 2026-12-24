@@ -1,84 +1,84 @@
 {
-  "updatedAt": "2026-12-23T05:52:01.795Z",
+  "updatedAt": "2026-12-24T05:56:25.288Z",
   "assets": {
     "BTC": {
       "exchangeNetFlow1dUsd": 0,
       "exchangeNetFlow7dUsd": 1008,
-      "exchangeNetFlowZ": 0.18,
+      "exchangeNetFlowZ": 0.17,
       "exchangeLean": "neutral",
       "whaleNetFlow7dUsd": 0,
       "whaleAccumulationScore": 50,
       "whaleLean": "neutral",
       "exchangeReserveAmount": 157015.87,
-      "reserveChange30dPct": -72.35,
+      "reserveChange30dPct": -71.94,
       "reserveLean": "bullish",
-      "priceChange7dPct": 5.85,
+      "priceChange7dPct": 4.82,
       "divergence": "none",
-      "samples": 180
+      "samples": 181
     },
     "ETH": {
-      "exchangeNetFlow1dUsd": 31217114,
-      "exchangeNetFlow7dUsd": 50313722,
-      "exchangeNetFlowZ": -0.08,
-      "exchangeLean": "neutral",
-      "whaleNetFlow7dUsd": 49,
+      "exchangeNetFlow1dUsd": -15263102,
+      "exchangeNetFlow7dUsd": -2205721,
+      "exchangeNetFlowZ": -0.64,
+      "exchangeLean": "bullish",
+      "whaleNetFlow7dUsd": 43,
       "whaleAccumulationScore": 37.7,
       "whaleLean": "bearish",
-      "exchangeReserveAmount": 4215135.61,
-      "reserveChange30dPct": 20.74,
+      "exchangeReserveAmount": 4205135.61,
+      "reserveChange30dPct": 20.45,
       "reserveLean": "bearish",
-      "priceChange7dPct": 9.16,
+      "priceChange7dPct": 9.57,
       "divergence": "none",
-      "samples": 180
+      "samples": 181
     },
     "USDT": {
-      "exchangeNetFlow1dUsd": 47537292,
-      "exchangeNetFlow7dUsd": 170365492,
-      "exchangeNetFlowZ": 0.1,
-      "exchangeLean": "neutral",
-      "whaleNetFlow7dUsd": -111657298,
-      "whaleAccumulationScore": 49.1,
-      "whaleLean": "neutral",
-      "exchangeReserveAmount": 17607193419.82,
-      "reserveChange30dPct": 5.25,
+      "exchangeNetFlow1dUsd": -209804490,
+      "exchangeNetFlow7dUsd": -62282774,
+      "exchangeNetFlowZ": -1.28,
+      "exchangeLean": "bullish",
+      "whaleNetFlow7dUsd": 105906544,
+      "whaleAccumulationScore": 76.2,
+      "whaleLean": "bullish",
+      "exchangeReserveAmount": 17397193419.82,
+      "reserveChange30dPct": 4,
       "reserveLean": "bearish",
-      "priceChange7dPct": 0.01,
+      "priceChange7dPct": 0,
       "divergence": "none",
-      "samples": 180
+      "samples": 181
     },
     "USDC": {
       "exchangeNetFlow1dUsd": 0,
       "exchangeNetFlow7dUsd": 0,
       "exchangeNetFlowZ": 0,
       "exchangeLean": "neutral",
-      "whaleNetFlow7dUsd": -22053662,
-      "whaleAccumulationScore": 41.1,
-      "whaleLean": "neutral",
+      "whaleNetFlow7dUsd": -523843833,
+      "whaleAccumulationScore": 26.9,
+      "whaleLean": "bearish",
       "exchangeReserveAmount": 0,
       "reserveChange30dPct": null,
       "reserveLean": "neutral",
-      "priceChange7dPct": 0,
+      "priceChange7dPct": 0.01,
       "divergence": "none",
-      "samples": 180
+      "samples": 181
     },
     "SOL": {
       "exchangeNetFlow1dUsd": 0,
       "exchangeNetFlow7dUsd": 0,
       "exchangeNetFlowZ": 0.18,
       "exchangeLean": "neutral",
-      "whaleNetFlow7dUsd": -919189,
-      "whaleAccumulationScore": 37.9,
-      "whaleLean": "bearish",
+      "whaleNetFlow7dUsd": -196315,
+      "whaleAccumulationScore": 68.8,
+      "whaleLean": "bullish",
       "exchangeReserveAmount": 9000003.44,
       "reserveChange30dPct": -3.23,
       "reserveLean": "bullish",
-      "priceChange7dPct": 4.91,
+      "priceChange7dPct": 6.5,
       "divergence": "bearish",
-      "samples": 180
+      "samples": 181
     }
   },
   "dryPowder": {
-    "usd": 77005962982,
-    "change7dPct": 0.46
+    "usd": 76900616017,
+    "change7dPct": -0.49
   }
 }
